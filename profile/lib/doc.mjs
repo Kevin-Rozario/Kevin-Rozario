@@ -9,7 +9,7 @@ const file = (pkg, name) => require.resolve(`${pkg}/package.json`).replace('pack
 // fk: masthead blackletter, hd: headlines, bd/bdi: body serif, sn: small sans labels
 export const FONTS = {
   fk: { path: file('@fontsource/unifrakturcook', 'unifrakturcook-latin-700-normal'), weight: 700, style: 'normal', fallback: 'Georgia,serif' },
-  hd: { path: file('@fontsource/playfair-display', 'playfair-display-latin-700-normal'), weight: 700, style: 'normal', fallback: 'Georgia,serif' },
+  hd: { path: file('@fontsource/source-serif-4', 'source-serif-4-latin-700-normal'), weight: 700, style: 'normal', fallback: 'Georgia,serif' },
   bd: { path: file('@fontsource/source-serif-4', 'source-serif-4-latin-400-normal'), weight: 400, style: 'normal', fallback: 'Georgia,serif' },
   bdi: { path: file('@fontsource/source-serif-4', 'source-serif-4-latin-400-italic'), weight: 400, style: 'italic', fallback: 'Georgia,serif' },
   sn: { path: file('@fontsource/libre-franklin', 'libre-franklin-latin-600-normal'), weight: 600, style: 'normal', fallback: 'Helvetica,Arial,sans-serif' },
@@ -23,7 +23,7 @@ export const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
 
 // Rough average glyph width (em) per font. Slightly generous on purpose: used to wrap
 // text and to fail the build if a line could overflow its card.
-const EM = { fk: 0.5, hd: 0.58, bd: 0.46, bdi: 0.44, sn: 0.62 };
+const EM = { fk: 0.5, hd: 0.54, bd: 0.46, bdi: 0.44, sn: 0.62 };
 const textWidth = (str, f, size, ls = 0) => [...String(str)].length * (size * EM[f] + ls);
 
 export function wrap(s, f, size, width) {
