@@ -1,0 +1,114 @@
+{
+  "login": "Kevin-Rozario",
+  "role": "Backend Engineer",
+  "location": "Mumbai, India",
+  "stack": [
+    {
+      "name": "TypeScript",
+      "icon": "typescript",
+      "tier": "core"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs",
+      "tier": "core"
+    },
+    {
+      "name": "Hono",
+      "icon": "hono",
+      "tier": "core"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql",
+      "tier": "core"
+    },
+    {
+      "name": "Redis",
+      "icon": "redis",
+      "tier": "core"
+    },
+    {
+      "name": "Python",
+      "icon": "python",
+      "tier": "also"
+    },
+    {
+      "name": "FastAPI",
+      "icon": "fastapi",
+      "tier": "also"
+    },
+    {
+      "name": "Express",
+      "icon": "express",
+      "tier": "also"
+    },
+    {
+      "name": "Next.js",
+      "icon": "nextdotjs",
+      "tier": "also"
+    },
+    {
+      "name": "React",
+      "icon": "react",
+      "tier": "also"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker",
+      "tier": "also"
+    },
+    {
+      "name": "C++",
+      "icon": "cplusplus",
+      "tier": "also"
+    },
+    {
+      "name": "Git",
+      "icon": "git",
+      "tier": "also"
+    }
+  ],
+  "projects": [
+    {
+      "name": "limitwall",
+      "url": "https://github.com/Kevin-Rozario/limitwall",
+      "description": "Redis-backed rate limiting middleware for Hono with four algorithms in one package.",
+      "language": "TypeScript"
+    },
+    {
+      "name": "OmniAssist",
+      "url": "https://github.com/Kevin-Rozario/OmniAssist",
+      "description": "An IT support copilot on agentic RAG that streams cited answers from a company knowledge base.",
+      "language": "TypeScript"
+    },
+    {
+      "name": "Wisp",
+      "url": "https://wisp.kevinrozario.com",
+      "description": "Ephemeral, end-to-end encrypted chat for two. No accounts, no history, gone when you both leave.",
+      "language": "Live project",
+      "cta": "Open Wisp"
+    },
+    {
+      "name": "debrief",
+      "url": "https://github.com/Kevin-Rozario/debrief",
+      "description": "A consultation notes API where sharing locks the note and corrections are dated addenda.",
+      "language": "Python"
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Kevin-Rozario",
+      "handle": "Kevin-Rozario"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/kevin-rozario",
+      "handle": "kevin-rozario"
+    }
+  ],
+  "tagline": "building quiet, reliable systems",
+  "intro": "I build APIs, middleware and tooling with TypeScript, Python and Redis. Currently working on limitwall, a rate limiter for Hono.",
+  "fullName": "Kevin Rozario"
+}

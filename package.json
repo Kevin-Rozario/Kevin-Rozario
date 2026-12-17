@@ -1,0 +1,29 @@
+{
+  "name": "kevin-rozario-profile",
+  "version": "1.0.0",
+  "description": "Newspaper-style GitHub profile README, rendered to SVG cards",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "validate": "node profile/validate.mjs",
+    "test": "node profile/validate.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kevin-Rozario/Kevin-Rozario.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@fontsource/libre-franklin": "5.3.1",
+    "@fontsource/playfair-display": "5.3.1",
+    "@fontsource/source-serif-4": "5.3.2",
+    "@fontsource/unifrakturcook": "5.3.1",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
