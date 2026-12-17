@@ -15,8 +15,8 @@ export const FONTS = {
   sn: { path: file('@fontsource/libre-franklin', 'libre-franklin-latin-600-normal'), weight: 600, style: 'normal', fallback: 'Helvetica,Arial,sans-serif' },
 };
 export const THEMES = {
-  light: { ink: '#121212', muted: '#5A5A5A', hair: '#CFCFCF' },
-  dark: { ink: '#E9E9E9', muted: '#9A9A9A', hair: '#3A3A3A' },
+  light: { ink: '#121212', muted: '#5A5A5A', hair: '#CFCFCF', paper: '#FFFFFF' },
+  dark: { ink: '#E9E9E9', muted: '#9A9A9A', hair: '#3A3A3A', paper: '#0D1117' },
 };
 
 export const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');

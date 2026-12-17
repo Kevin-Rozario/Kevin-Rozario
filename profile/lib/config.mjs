@@ -23,6 +23,7 @@ export function configProblems(c) {
   });
   if (!Array.isArray(c.links) || !c.links.length) errs.push('links must be a non-empty array');
   (c.links || []).forEach((l, i) => { str(l.label, `links[${i}].label`); url(l.url, `links[${i}].url`, ['https://', 'mailto:']); });
+  if (c.openToWork !== undefined && typeof c.openToWork !== 'boolean') errs.push('openToWork must be true or false');
   return errs;
 }
 

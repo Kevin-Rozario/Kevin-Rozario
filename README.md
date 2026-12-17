@@ -1,5 +1,5 @@
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/masthead-dark.svg"><img src="profile/cards/masthead-light.svg" alt="Kevin Rozario. Backend Engineer, Mumbai, India" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/masthead-dark.svg"><img src="profile/cards/masthead-light.svg" alt="Kevin Rozario. Software Engineer, Mumbai, India" width="100%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/lead-dark.svg"><img src="profile/cards/lead-light.svg" alt="building quiet, reliable systems. I build APIs, middleware and tooling with TypeScript, Python and Redis. Currently working on limitwall, a rate limiter for Hono." width="100%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/sec-projects-dark.svg"><img src="profile/cards/sec-projects-light.svg" alt="Projects" width="100%"></picture>
 <a href="https://github.com/Kevin-Rozario/limitwall"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-0-dark.svg"><img src="profile/cards/project-0-light.svg" alt="limitwall: Redis-backed rate limiting middleware for Hono with four algorithms in one package." width="49.5%"></picture></a>

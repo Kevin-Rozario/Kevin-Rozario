@@ -32,7 +32,11 @@ add('masthead', `${cfg.fullName}. ${cfg.role}, ${cfg.location}`, (t) => {
   const d = new Doc(W, 156, t, `${cfg.fullName}. ${cfg.role}, ${cfg.location}`);
   d.label(0, 16, 'Vol. I · No. 1');
   d.label(W / 2, 16, `${cfg.location.split(',')[0]} Edition`, { anchor: 'middle' });
-  d.label(W, 16, 'Est. 2024', { anchor: 'end' });
+  if (cfg.openToWork) {
+    // inverted pill: easy to spot at first glance
+    d.rect(W - 112, 0, 112, 20, t.ink);
+    d.label(W - 56, 14, 'Open to work', { anchor: 'middle', fill: t.paper, size: 9.5 });
+  } else d.label(W, 16, 'Est. 2024', { anchor: 'end' });
   d.hr(26);
   d.text(W / 2, 90, cfg.fullName, { f: 'fk', size: 58, anchor: 'middle' });
   d.hr(108, 3); d.hr(114, 1);
@@ -128,7 +132,8 @@ add('stack', stackAlt, (t) => {
 
 // 6. Contact
 section('sec-contact', 'Contact');
-cfg.links.forEach((l, i) => story(`contact-${i}`, 'Find me on', l.label, l.handle || 'Open a conversation.', `Visit ${l.label}`, l.url, i % 2 === 0));
+const contacts = cfg.links.map((l) => ({ ...l, summary: l.handle || 'Open a conversation.', cta: `Visit ${l.label}` }));
+contacts.forEach((l, i) => story(`contact-${i}`, 'Find me on', l.label, l.summary, l.cta, l.url, i % 2 === 0));
 
 // 7. Footer
 add('footer', `${cfg.fullName}, ${cfg.location}`, (t) => {

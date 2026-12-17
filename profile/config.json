@@ -1,6 +1,6 @@
 {
   "login": "Kevin-Rozario",
-  "role": "Backend Engineer",
+  "role": "Software Engineer",
   "location": "Mumbai, India",
   "stack": [
     {
@@ -110,5 +110,6 @@
   ],
   "tagline": "building quiet, reliable systems",
   "intro": "I build APIs, middleware and tooling with TypeScript, Python and Redis. Currently working on limitwall, a rate limiter for Hono.",
-  "fullName": "Kevin Rozario"
+  "fullName": "Kevin Rozario",
+  "openToWork": true
 }
