@@ -102,7 +102,8 @@ function story(name, kicker, title, summary, cta, href, left) {
     d.rect(x, yb + 5, cta.length * 7.6, 1);
     if (left) d.rect(HALF - 1, 14, 1, d.h - 28, t.hair);
     return d;
-  }, href, '49.5%');
+  }, href, '49.9%');
+  blocks[blocks.length - 1].left = left;
 }
 section('sec-projects', 'Projects');
 cfg.projects.forEach((p, i) => story(`project-${i}`, p.language, p.name, p.description, p.cta || 'Read the story', p.url, i % 2 === 0));
@@ -159,10 +160,15 @@ if (warnings.length) {
   process.exit(1);
 }
 
+// Side-by-side cards are glued together (no whitespace) and sized to 49.9% each: any gap or a 99%+ total
+// makes narrow screens (phones) wrap them into a staggered single column.
 const html = (base) => blocks.map((b) => {
   const alt = esc(b.alt);
   const img = `<picture><source media="(prefers-color-scheme: dark)" srcset="${base}${b.name}-dark.svg"><img src="${base}${b.name}-light.svg" alt="${alt}" width="${b.w}"></picture>`;
   return b.href ? `<a href="${esc(b.href)}">${img}</a>` : img;
-}).join('\n');
+}).reduce((acc, cur, i) => {
+  const glue = blocks[i].w !== '100%' && blocks[i - 1]?.w !== '100%' && blocks[i - 1] && blocks[i].left === false;
+  return acc + (i === 0 ? '' : glue ? '' : '\n') + cur;
+}, '');
 await writeFile(join(root, 'README.md'), `<p align="center">\n${html('profile/cards/')}\n</p>\n`);
 console.log(`Rendered ${blocks.length * 2} SVGs and README.md${data ? '' : ' (no fetched data: sidebar shows the issue index)'}`);
